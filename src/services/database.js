@@ -6,12 +6,12 @@
 const { createClient } = require("@supabase/supabase-js");
 const config = require("../../config");
 const logger = require("../utils/logger");
-
 // Initialize Supabase client with service role key for backend operations
 // IMPORTANT: Use service_role key for backend operations, not anon key
 // let supabaseKey = config.supabase.serviceRoleKey || config.supabase.anonKey;
 let supabaseKey = config.supabase.anonKey;
 
+// a 
 // Validate that we have a key
 if (!supabaseKey || supabaseKey.trim() === "") {
   throw new Error(
