@@ -1,0 +1,29 @@
+{
+  "name": "pakpost-automated-tracking",
+  "version": "2.0.0",
+  "description": "Automated tracking system for Pakistan Post shipments",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "scrape": "node scraper.js"
+  },
+  "keywords": [
+    "pakistan-post",
+    "tracking",
+    "scraper",
+    "automation"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.39.0",
+    "axios": "^1.6.0",
+    "cheerio": "^1.0.0-rc.12",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "node-cron": "^3.0.3"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
